@@ -26,6 +26,7 @@ lesson from a different angle.
 | [`fastapi_poc.py`](fastapi_poc.py) | Same four endpoints and checks, reimplemented on FastAPI/Starlette with a plain `jinja2.Environment`, to show the bug is framework-agnostic. |
 | [`request_flask_poc.py`](request_flask_poc.py) | A small `requests`-based client that hits a running `flask_poc.py --serve` instance from the outside, the way a real attacker's HTTP client would. |
 | [`FINDINGS.md`](FINDINGS.md) | Full report: reproduction steps, actual output, root cause, impact, and remediation for every check, for both Flask and FastAPI. |
+| [`box/`](box/) | A small single-vulnerability practice target ("Greeting Card Co.") with a flag to capture via SSTI — same bug, framed as a tiny CTF-style challenge instead of a `/greet-unsafe` demo. See [`box/README.md`](box/README.md) for the brief and [`box/SOLUTION.md`](box/SOLUTION.md) for the walkthrough. |
 
 ## Running it
 
